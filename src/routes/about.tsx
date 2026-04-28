@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import lifestyle from "@/assets/wcc-lifestyle.jpg";
+import lifestyle from "@/assets/hero.png";
 
 export const Route = createFileRoute("/about")({
   head: () => ({

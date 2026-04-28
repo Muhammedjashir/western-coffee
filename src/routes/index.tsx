@@ -2,10 +2,11 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, Sparkles, ShieldCheck, Star, MapPin, Phone, Clock, Truck, Coffee, Flame, Package, Award, Leaf } from "lucide-react";
 import hero from "@/assets/wcc-hero.jpg";
-import lifestyle from "@/assets/wcc-lifestyle.jpg";
+import lifestyle from "@/assets/hero.png";
 import espresso from "@/assets/wcc-espresso.jpg";
 import { products, categories } from "@/data/products";
 import { ProductCard } from "@/components/ProductCard";
+import fav from "@/assets/favi.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -82,7 +83,7 @@ function HomePage() {
               and businesses across India.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <Link to="/shop"
+              <Link to="/"
                 className="group inline-flex items-center gap-2 rounded-full bg-warm-gradient px-7 py-4 text-xs font-semibold uppercase tracking-[0.25em] text-white shadow-xl transition-transform hover:scale-105">
                 Explore Products <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>

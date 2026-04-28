@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, Search, ShoppingBag, X, Moon, Sun, Coffee } from "lucide-react";
+import fav from "@/assets/favi.png";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -54,9 +55,13 @@ export function SiteHeader() {
           </button>
 
           <Link to="/" className="flex items-center gap-3 group">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-warm-gradient text-white transition-transform group-hover:rotate-12">
-              <Coffee className="h-5 w-5" />
-            </span>
+          <span className="flex h-12 w-12 items-center justify-center rounded-full  text-white transition-transform group-hover:rotate-12 overflow-hidden">
+  <img
+    src={fav}
+    alt="Favorite Icon"
+    className="h-30 w-30 object-contain"
+  />
+</span>
             <div className="leading-tight">
               <p className="font-display text-lg md:text-xl text-primary tracking-tight">WESTERN COFFEE</p>
               <p className="text-[9px] uppercase tracking-[0.35em] text-muted-foreground">Curing Works</p>
